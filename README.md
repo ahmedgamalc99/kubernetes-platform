@@ -1,0 +1,2 @@
+# kubernetes-platform
+Install MiniKube
